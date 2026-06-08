@@ -1,0 +1,52 @@
+{
+  "version": "4",
+  "groupKey": "{}:{alertname=\"KubePodCrashLooping\"}",
+  "status": "firing",
+  "receiver": "ai-cloudops-assistant",
+  "groupLabels": {
+    "alertname": "KubePodCrashLooping"
+  },
+  "commonLabels": {
+    "alertname": "KubePodCrashLooping",
+    "severity": "critical",
+    "namespace": "payments",
+    "cluster": "prod-gke-asia-south1"
+  },
+  "commonAnnotations": {
+    "runbook_url": "https://runbooks.internal/kube-pod-crashlooping"
+  },
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "KubePodCrashLooping",
+        "severity": "critical",
+        "namespace": "payments",
+        "pod": "payment-webhook-handler-7d8f9c6b5-x2k9p",
+        "container": "payment-webhook-handler",
+        "job": "kube-state-metrics"
+      },
+      "annotations": {
+        "summary": "Pod payments/payment-webhook-handler-7d8f9c6b5-x2k9p (container payment-webhook-handler) is restarting 6.2 times / 10 minutes",
+        "description": "Container has restarted 31 times in the last 50 minutes. Last termination reason: OOMKilled (exit code 137)."
+      },
+      "startsAt": "2026-06-08T11:02:30Z"
+    },
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "KubePodCrashLooping",
+        "severity": "critical",
+        "namespace": "payments",
+        "pod": "payment-webhook-handler-7d8f9c6b5-q7m1z",
+        "container": "payment-webhook-handler",
+        "job": "kube-state-metrics"
+      },
+      "annotations": {
+        "summary": "Pod payments/payment-webhook-handler-7d8f9c6b5-q7m1z (container payment-webhook-handler) is restarting 5.8 times / 10 minutes",
+        "description": "Container has restarted 28 times in the last 50 minutes. Last termination reason: OOMKilled (exit code 137)."
+      },
+      "startsAt": "2026-06-08T11:04:10Z"
+    }
+  ]
+}

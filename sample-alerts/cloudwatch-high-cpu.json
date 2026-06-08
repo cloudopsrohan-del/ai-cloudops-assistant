@@ -1,0 +1,7 @@
+{
+  "Type": "Notification",
+  "MessageId": "8f6a1c2d-test-message-id",
+  "TopicArn": "arn:aws:sns:ap-south-1:123456789012:prod-cloudwatch-alarms",
+  "Subject": "ALARM: \"prod-checkout-api-high-cpu\" in Asia Pacific (Mumbai)",
+  "Message": "{\"AlarmName\":\"prod-checkout-api-high-cpu\",\"AlarmDescription\":\"Triggers when checkout-api EC2 fleet average CPU exceeds 85% for 3 consecutive periods\",\"AWSAccountId\":\"123456789012\",\"NewStateValue\":\"ALARM\",\"NewStateReason\":\"Threshold Crossed: 3 out of the last 3 datapoints [94.2 (08/06/26 09:42:00), 91.8 (08/06/26 09:37:00), 88.5 (08/06/26 09:32:00)] were greater than the threshold (85.0).\",\"StateChangeTime\":\"2026-06-08T09:43:12.000Z\",\"Region\":\"Asia Pacific (Mumbai)\",\"OldStateValue\":\"OK\",\"Trigger\":{\"MetricName\":\"CPUUtilization\",\"Namespace\":\"AWS/EC2\",\"Statistic\":\"AVERAGE\",\"Dimensions\":[{\"name\":\"AutoScalingGroupName\",\"value\":\"checkout-api-asg-prod\"}],\"Period\":300,\"EvaluationPeriods\":3,\"ComparisonOperator\":\"GreaterThanThreshold\",\"Threshold\":85.0}}"
+}

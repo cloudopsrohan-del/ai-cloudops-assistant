@@ -1,0 +1,35 @@
+{
+  "version": "4",
+  "groupKey": "{}:{alertname=\"NodeFilesystemAlmostOutOfSpace\"}",
+  "status": "firing",
+  "receiver": "ai-cloudops-assistant",
+  "groupLabels": {
+    "alertname": "NodeFilesystemAlmostOutOfSpace"
+  },
+  "commonLabels": {
+    "alertname": "NodeFilesystemAlmostOutOfSpace",
+    "severity": "warning",
+    "cluster": "prod-eks-ap-south-1"
+  },
+  "commonAnnotations": {
+    "runbook_url": "https://runbooks.internal/node-disk-pressure"
+  },
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "NodeFilesystemAlmostOutOfSpace",
+        "severity": "warning",
+        "instance": "ip-10-0-3-142.ap-south-1.compute.internal",
+        "device": "/dev/nvme0n1p1",
+        "mountpoint": "/var/lib/docker",
+        "job": "node-exporter"
+      },
+      "annotations": {
+        "summary": "Filesystem on /var/lib/docker at ip-10-0-3-142 is predicted to run out of space within 4 hours",
+        "description": "Available space is 8.2% (down from 34% three days ago). Growth rate suggests log files or unpruned container images are accumulating faster than usual."
+      },
+      "startsAt": "2026-06-08T07:15:00Z"
+    }
+  ]
+}

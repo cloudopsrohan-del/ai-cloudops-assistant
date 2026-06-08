@@ -1,0 +1,7 @@
+{
+  "Type": "Notification",
+  "MessageId": "3b9d5e7f-test-message-id",
+  "TopicArn": "arn:aws:sns:ap-south-1:123456789012:prod-cloudwatch-alarms",
+  "Subject": "ALARM: \"prod-orders-db-connection-saturation\" in Asia Pacific (Mumbai)",
+  "Message": "{\"AlarmName\":\"prod-orders-db-connection-saturation\",\"AlarmDescription\":\"DatabaseConnections approaching max_connections limit for db.t3.medium (≈90 connections)\",\"AWSAccountId\":\"123456789012\",\"NewStateValue\":\"ALARM\",\"NewStateReason\":\"Threshold Crossed: 2 out of the last 2 datapoints [87.0 (08/06/26 10:05:00), 89.0 (08/06/26 10:10:00)] were greater than the threshold (80.0).\",\"StateChangeTime\":\"2026-06-08T10:11:05.000Z\",\"Region\":\"Asia Pacific (Mumbai)\",\"OldStateValue\":\"OK\",\"Trigger\":{\"MetricName\":\"DatabaseConnections\",\"Namespace\":\"AWS/RDS\",\"Statistic\":\"AVERAGE\",\"Dimensions\":[{\"name\":\"DBInstanceIdentifier\",\"value\":\"prod-orders-db\"}],\"Period\":300,\"EvaluationPeriods\":2,\"ComparisonOperator\":\"GreaterThanThreshold\",\"Threshold\":80.0}}"
+}
